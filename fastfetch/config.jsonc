@@ -1,0 +1,110 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "type": "none"
+    },
+    "display": {
+        "separator": " "
+    },
+    "modules": [
+        "break",
+        {
+            "type": "title",
+            "color": {
+                "user": "#F5C2E7",
+                "at": "#CDD6F4",
+                "host": "#89DCEB"
+            }
+        },
+        "break",
+        {
+            "type": "os",
+            "key": "OS: ",
+            "keyColor": "#89DCEB"
+        },
+        // {
+        //   "type": "kernel",
+        //   "key": "",
+        //   "keyColor": "#74C7EC"
+        // },
+        // {
+        //   "type": "packages",
+        //   "key": "",
+        //   "keyColor": "#F9E2AF"
+        // },
+        // {
+        //   "type": "shell",
+        //   "key": "",
+        //   "keyColor": "#A6E3A1"
+        // },
+        // {
+        //   "type": "terminal",
+        //   "key": "",
+        //   "keyColor": "#94E2D5"
+        // },
+        // {
+        //   "type": "terminalfont",
+        //   "key": "",
+        //   "keyColor": "#74C7EC"
+        // },
+        // "break",
+        {
+            "type": "cpu",
+            "key": "CPU: ",
+            "keyColor": "#F5C2E7"
+        },
+        {
+            "type": "gpu",
+            "key": "GPU: ",
+            "keyColor": "#CBA6F7"
+        },
+        {
+            "type": "board",
+            "key": "Board: ",
+            "keyColor": "#FAB387"
+        },
+        {
+            "type": "memory",
+            "key": "Memory: ",
+            "keyColor": "#A6E3A1",
+            "format": "{used} / {total} ({percentage})"
+        },
+        {
+            "type": "disk",
+            "key": "Disk: ",
+            "keyColor": "#94E2D5"
+        },
+        {
+            "type": "display",
+            "key": "Display: ",
+            "keyColor": "#89DCEB"
+        },
+        // "break",
+        // {
+        //   "type": "sound",
+        //   "key": "🔊",
+        //   "keyColor": "#F5C2E7"
+        // },
+        // {
+        //   "type": "localip",
+        //   "key": "",
+        //   "keyColor": "#FAB387"
+        // },
+        // "break",
+        // {
+        //   "type": "datetime",
+        //   "key": "",
+        //   "keyColor": "#F9E2AF"
+        // },
+        {
+            "type": "uptime",
+            "key": "Uptime: ",
+            "keyColor": "#F2CDCD"
+        },
+        "break",
+        {
+            "type": "colors",
+            "symbol": "circle"
+        }
+    ]
+}
